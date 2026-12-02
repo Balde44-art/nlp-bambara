@@ -4,3 +4,7 @@ date,experiment,model,direction,n_sentences,bleu,chrf
 2026-11-25T15:09:51,lora-r32-4ep,facebook/nllb-200-distilled-600M,fr-bam,300,14.81,42.77
 2026-11-25T15:31:04,baseline-final,facebook/nllb-200-distilled-600M,fr-bam,1499,6.23,27.46
 2026-11-25T15:31:04,lora-final,facebook/nllb-200-distilled-600M,fr-bam,1499,15.23,42.36
+2026-12-02T15:13:55,lora-r32-2ep-train_plus_10000,facebook/nllb-200-distilled-600M,fr-bam,300,12.7,39.02
+2026-12-02T18:07:53,lora-r32-2ep-train_plus_10000,facebook/nllb-200-distilled-600M,fr-bam,300,12.39,38.99
+2026-12-02T18:33:21,baseline-final,facebook/nllb-200-distilled-600M,fr-bam,1499,6.23,27.46
+2026-12-02T18:33:21,lora-final,facebook/nllb-200-distilled-600M,fr-bam,1499,15.23,42.36
