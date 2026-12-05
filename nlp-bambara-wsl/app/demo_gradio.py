@@ -8,6 +8,7 @@ Puis ouvrir http://127.0.0.1:7860 dans le navigateur Windows (WSL n'ouvre pas de
 Sur une carte de moins de 6 Go, un seul modele est charge (mode economique).
 """
 
+import json
 import os
 import re
 import sys
@@ -66,6 +67,22 @@ DIRECTIONS = {
 }
 
 
+def load_generation_extra(results_dir):
+    """Réglages anti-répétition : lus dans results/generation_config.json (écrit par le notebook 04), sinon valeur par défaut."""
+    extra = {"no_repeat_ngram_size": 4}
+    f = results_dir / "generation_config.json"
+    if f.exists():
+        try:
+            extra.update(json.loads(f.read_text(encoding="utf-8")))
+        except (OSError, ValueError):
+            pass
+    return {k: v for k, v in extra.items() if v}   # 0 = désactivé : on ne passe pas le paramètre
+
+
+GEN_EXTRA = load_generation_extra(ROOT / "results")
+print("Réglages anti-répétition :", GEN_EXTRA or "aucun")
+
+
 def translate(model, texts, src, tgt, num_beams=4, max_new_tokens=192):
     tokenizer.src_lang = src
     enc = tokenizer(texts, return_tensors="pt", padding=True, truncation=True, max_length=256).to(device)
@@ -75,6 +92,7 @@ def translate(model, texts, src, tgt, num_beams=4, max_new_tokens=192):
             forced_bos_token_id=tokenizer.convert_tokens_to_ids(tgt),
             num_beams=num_beams,
             max_new_tokens=max_new_tokens,
+            **GEN_EXTRA,
         )
     return tokenizer.batch_decode(out, skip_special_tokens=True)
 
