@@ -1,0 +1,9 @@
+système,jeu,n_phrases,bleu,chrf
+NLLB seul,presse,300,6.68,29.97
+NLLB seul,hors presse,500,5.98,25.89
+nllb-fr-bam-lora,presse,300,14.93,43.08
+nllb-fr-bam-lora,hors presse,500,6.19,26.77
+nllb-fr-bam-lora-train_plus_10000,presse,300,12.26,39.46
+nllb-fr-bam-lora-train_plus_10000,hors presse,500,9.91,28.77
+nllb-fr-bam-lora-train_plus_10000-puis-train,presse,300,13.22,40.78
+nllb-fr-bam-lora-train_plus_10000-puis-train,hors presse,500,8.46,28.28
