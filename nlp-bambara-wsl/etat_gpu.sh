@@ -6,7 +6,7 @@ cd "$(dirname "$(readlink -f "$0")")" || exit 1
 if command -v nvidia-smi >/dev/null 2>&1; then
   nvidia-smi --query-gpu=name,memory.used,memory.total --format=csv
 else
-  echo "nvidia-smi introuvable dans WSL (pilote NVIDIA cote Windows manquant ou ancien)."
+  echo "nvidia-smi introuvable (pilote NVIDIA absent ou non charge)."
 fi
 echo
 echo "Noyaux Jupyter (ipykernel) de ce projet qui tournent :"

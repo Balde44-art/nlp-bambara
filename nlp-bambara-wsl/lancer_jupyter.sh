@@ -15,7 +15,7 @@ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 echo "Demarrage de JupyterLab ..."
 echo "Copie l'adresse http://127.0.0.1:8888/lab?token=... affichee ci-dessous"
-echo "et ouvre-la dans le navigateur Windows. Puis : dossier notebooks > notebook 01."
+echo "et ouvre-la dans ton navigateur. Puis : dossier notebooks > notebook 01."
 echo "Pour arreter : Ctrl+C deux fois."
 echo "Astuce 4 Go : ferme les notebooks termines (Kernel > Shut Down) avant d'en ouvrir un autre."
 exec jupyter lab --no-browser --ip=127.0.0.1 --port=8888

@@ -1,6 +1,6 @@
 """Verifie que l'installation est complete et dit si le GPU est utilisable.
 
-Lancement (dans WSL) :
+Lancement (sous Ubuntu) :
     bash verifier_installation.sh
 """
 

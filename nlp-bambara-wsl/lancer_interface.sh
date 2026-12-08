@@ -13,6 +13,6 @@ export TOKENIZERS_PARALLELISM=false
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 echo "Chargement des modeles, une minute environ ..."
-echo "Quand l'adresse http://127.0.0.1:7860 apparait, ouvre-la dans le navigateur Windows."
+echo "Quand l'adresse http://127.0.0.1:7860 apparait, ouvre-la dans ton navigateur."
 echo "(Ferme JupyterLab avant : deux programmes ne tiennent pas ensemble dans 4 Go.)"
 exec python app/demo_gradio.py
