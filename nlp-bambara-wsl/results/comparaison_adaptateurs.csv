@@ -9,3 +9,5 @@ nllb-fr-bam-lora-train_plus_10000-puis-train,presse,300,13.22,40.78
 nllb-fr-bam-lora-train_plus_10000-puis-train,hors presse,500,8.48,29.29
 nllb-fr-bam-lora-puis-train_plus_15000_mafandx2,presse,300,14.75,43.55
 nllb-fr-bam-lora-puis-train_plus_15000_mafandx2,hors presse,500,9.37,28.92
+nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000,presse,300,15.89,44.79
+nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000,hors presse,500,9.12,29.7

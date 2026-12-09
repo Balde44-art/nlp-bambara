@@ -20,9 +20,9 @@ import torch
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parent.parent
-# Adaptateur à utiliser : par défaut celui du notebook 05. Pour en essayer un autre (notebook 07) :
+# Adaptateur par défaut : Kumatigi 10000, meilleur résultat global du notebook 08. Pour en choisir un autre :
 #   ADAPTER_NAME=nllb-fr-bam-lora-train_plus_10000 bash lancer_interface.sh
-ADAPTER_NAME = os.environ.get("ADAPTER_NAME", "nllb-fr-bam-lora")
+ADAPTER_NAME = os.environ.get("ADAPTER_NAME", "nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000")
 ADAPTER_DIR = ROOT / "models" / ADAPTER_NAME
 MODEL_NAME = "facebook/nllb-200-distilled-600M"
 FR, BAM = "fra_Latn", "bam_Latn"

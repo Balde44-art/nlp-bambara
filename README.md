@@ -24,11 +24,12 @@ Les notebooks restent réglés pour une **carte NVIDIA de 4 Go** (mode économe 
 | 06 | `06_interface_gradio` | Interface web de traduction | recommandé |
 | 07 | `07_plus_de_donnees` | Ajouter le corpus Bayelemabaga (~47 000 paires) | non |
 | 08 | `08_comparer_adaptateurs` | Comparer les adaptateurs (presse et hors presse) | recommandé |
+| 09 | `09_kumatigi` | Ajouter un échantillon Kumatigi filtré au mélange d’entraînement | facultatif |
 | 08 | `08_synthese_vocale` | Texte bambara → voix, puis traduction → voix | facultatif pour la voix seule |
 
 **Parcours de base : 01 → 02 → 03 → 05 → 04 → 06.**
 
-**Données en plus (facultatif) : 07 → 05 (avec `train_plus_….tsv`) → 08 comparer.** La synthèse vocale se fait après un traducteur qui fonctionne.
+**Données en plus (facultatif) : 07 → 05 (avec `train_plus_….tsv`) → 08 comparer. Pour Kumatigi : 07 → 09 → 05 → 08.** La synthèse vocale se fait après un traducteur qui fonctionne.
 
 ---
 
@@ -181,7 +182,7 @@ nlp-bambara-wsl/
 ├── lancer_tests.sh
 ├── etat_gpu.sh
 ├── requirements.txt
-├── notebooks/          01 à 08 (deux notebooks numérotés 08)
+├── notebooks/          01 à 09 (deux notebooks numérotés 08)
 ├── src/langid.py
 ├── app/demo_gradio.py
 ├── tests/

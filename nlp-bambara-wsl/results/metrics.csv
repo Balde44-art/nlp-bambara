@@ -35,3 +35,16 @@ date,experiment,model,direction,n_sentences,bleu,chrf
 2026-12-09T04:14:57,cmp-nllb-fr-bam-lora-train_plus_10000-puis-train-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,8.48,29.29
 2026-12-09T04:14:57,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-presse,facebook/nllb-200-distilled-600M,fr-bam,300,14.75,43.55
 2026-12-09T04:14:57,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,9.37,28.92
+2026-12-09T08:49:55,lora-r32-2ep-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000,facebook/nllb-200-distilled-600M,fr-bam,300,15.89,44.79
+2026-12-09T16:15:06,cmp-NLLB-seul-presse,facebook/nllb-200-distilled-600M,fr-bam,300,6.68,29.97
+2026-12-09T16:15:06,cmp-NLLB-seul-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,5.92,25.82
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-presse,facebook/nllb-200-distilled-600M,fr-bam,300,14.93,43.08
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,6.55,27.09
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-train_plus_10000-presse,facebook/nllb-200-distilled-600M,fr-bam,300,12.26,39.46
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-train_plus_10000-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,10.33,29.22
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-train_plus_10000-puis-train-presse,facebook/nllb-200-distilled-600M,fr-bam,300,13.22,40.78
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-train_plus_10000-puis-train-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,8.48,29.29
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-presse,facebook/nllb-200-distilled-600M,fr-bam,300,14.75,43.55
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,9.37,28.92
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000-presse,facebook/nllb-200-distilled-600M,fr-bam,300,15.89,44.79
+2026-12-09T16:15:06,cmp-nllb-fr-bam-lora-puis-train_plus_15000_mafandx2-puis-train_plus_15000_mafandx4_kumatigi10000-hors-presse,facebook/nllb-200-distilled-600M,fr-bam,500,9.12,29.7
