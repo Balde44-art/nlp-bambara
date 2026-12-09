@@ -1,0 +1,781 @@
+forme	occurrences_bam	occurrences_lora	difference_lora_moins_bam	categorie	phrases_bam	phrases_lora
+ki	0	35	35	Uniquement LoRA		21,74,169,247,256,333,346,379,387,472,523,547,622,637,649,659,682,692,720,778,792,805,822,899,937,1136,1186,1189,1191,1219,1386,1425
+yi	0	32	32	Uniquement LoRA		90,104,156,169,268,288,336,339,362,370,401,455,548,720,747,797,867,891,940,945,1070,1108,1136,1148,1159,1266,1270,1276,1419,1434,1440
+yu	0	29	29	Uniquement LoRA		64,96,167,281,310,373,412,417,418,420,421,431,464,483,617,623,643,644,751,808,900,901,967,996,1014,1017,1029,1214,1424
+perezidan	70	99	29	Commun aux deux	5,6,13,47,49,50,196,204,223,226,227,229,230,232,244,272,291,294,303,306,310,488,501,506,509,513,516,533,553,590,634,635,644,747,793,800,813,814,827,830,874,917,931,935,945,955,1002,1004,1018,1103,1137,1148,1162,1192,1201,1263,1335,1336,1337,1378,1391,1394,1401,1403,1413,1442,1446,1493,1499	5,6,13,47,49,50,126,151,163,196,204,223,226,227,229,230,232,236,244,272,291,294,303,306,310,488,501,506,509,513,516,533,548,553,556,573,578,585,590,633,634,635,644,747,787,793,800,813,814,827,830,834,837,843,864,867,874,904,917,931,935,945,955,990,1002,1004,1018,1087,1103,1137,1148,1156,1162,1192,1201,1263,1335,1336,1337,1377,1378,1391,1394,1398,1401,1403,1413,1442,1445,1446,1467,1486,1493,1495,1499
+no	0	22	22	Uniquement LoRA		210,240,257,326,436,598,605,698,750,779,796,900,993,1015,1209,1217,1281,1295,1324,1401,1446
+federason	3	20	17	Commun aux deux	192,196,204	192,196,204,272,735,744,746,748,749,766,773,774,1468,1472,1474,1476,1477,1482,1493
+miliyon	11	26	15	Commun aux deux	138,140,141,142,157,395,398,399,400,409,662	395,398,399,400,409,956,1043,1046,1240,1283,1304,1305,1306,1325,1337,1341,1345,1346,1347,1348,1359
+Abidjan	0	8	8	Uniquement LoRA		294,315,832,833,834,1396,1397,1398
+ana	0	8	8	Uniquement LoRA		52,321,505,557,645,947,960,1223
+BAZOYƐMU	0	6	6	Uniquement LoRA		454,473,486,500,508,534
+Urubɛn	0	5	5	Uniquement LoRA		1292,1329,1331,1334,1348
+awiyɔpɔri	0	5	5	Uniquement LoRA		423,424,833,874,1397
+ARIPE	0	5	5	Uniquement LoRA		632,634,635,642,645
+ƐSI	2	7	5	Commun aux deux	874,882	317,319,321,323,1055
+SAYƐRI	0	4	4	Uniquement LoRA		1078,1079,1080,1087
+Ameriki	0	4	4	Uniquement LoRA		784,1037,1038,1215
+Karere	0	4	4	Uniquement LoRA		317,321,323,332
+PEYƐMU	1	5	4	Commun aux deux	1129	11,24,42,54,1129
+Farafina	0	4	4	Uniquement LoRA		317,794
+Alize	13	17	4	Commun aux deux	886,900,976,981,982,984,1004,1010,1014,1022,1210,1213	886,900,976,981,982,984,1004,1010,1012,1014,1020,1022,1097,1116,1210,1214
+Zene	0	4	4	Uniquement LoRA		76,574,575,577
+Etowo	0	4	4	Uniquement LoRA		395,397,399,609
+diplomaci	0	4	4	Uniquement LoRA		1414,1417,1423
+Femafu	0	3	3	Uniquement LoRA		1442,1467
+Alemaɲi	0	3	3	Uniquement LoRA		688,724,1198
+Yusufu	2	5	3	Commun aux deux	198,203	198,203,822,1118,1386
+Ɔngiriki	0	3	3	Uniquement LoRA		688,700,751
+Hubɛri	0	3	3	Uniquement LoRA		632,633,641
+Femafoti	0	3	3	Uniquement LoRA		1445,1466,1495
+ɔnizi	0	3	3	Uniquement LoRA		1037
+ɲanagwɛ	0	3	3	Uniquement LoRA		563,823,1387
+Afiriki	26	29	3	Commun aux deux	196,200,248,292,300,317,537,750,772,787,788,792,793,794,807,810,1099,1211,1215,1216,1442,1448	196,199,200,248,292,300,401,464,537,584,750,787,788,792,793,796,807,810,1099,1211,1215,1216,1432,1442,1448
+Koordinason	0	3	3	Uniquement LoRA		64,895,1020
+NDawu	0	3	3	Uniquement LoRA		232,244,931
+Tunizi	0	2	2	Uniquement LoRA		1116,1118
+Distriki	0	2	2	Uniquement LoRA		1080,1463
+Betirizi	0	2	2	Uniquement LoRA		831,1395
+Ramadan	0	2	2	Uniquement LoRA		981,983
+Hayaki	0	2	2	Uniquement LoRA		814,1378
+Perini	0	2	2	Uniquement LoRA		1139,1202
+Awitirisi	0	2	2	Uniquement LoRA		102,675
+Kameruni	3	5	2	Commun aux deux	401,402,404	395,401,402,404
+Brigite	0	2	2	Uniquement LoRA		828,1392
+Ifogasi	0	2	2	Uniquement LoRA		891,899
+AKI	0	2	2	Uniquement LoRA		327,648
+ɔni	0	2	2	Uniquement LoRA		1227,1228
+Buruno	0	2	2	Uniquement LoRA		258,646
+APEYƐSI	0	2	2	Uniquement LoRA		269,280
+E2ƐSI	0	2	2	Uniquement LoRA		1080,1094
+DEZESEYƐSI	0	2	2	Uniquement LoRA		217,220
+ƐPIYƐSI	0	2	2	Uniquement LoRA		817,1381
+Gɔrupu	0	2	2	Uniquement LoRA		1078,1087
+Ɛngiriki	0	2	2	Uniquement LoRA		722,723
+Aleki	0	2	2	Uniquement LoRA		1139,1202
+Nohumu	0	2	2	Uniquement LoRA		79,84
+Rolandi	0	2	2	Uniquement LoRA		236,251
+perezidanci	0	2	2	Uniquement LoRA		272,471
+Zaponi	0	2	2	Uniquement LoRA		152,777
+Delburu	0	2	2	Uniquement LoRA		304,314
+SEYƐMUYƐSI	0	2	2	Uniquement LoRA		289
+AYƐGI	0	2	2	Uniquement LoRA		282,1106
+Mohamɛdi	14	16	2	Commun aux deux	454,477,508,530,1000,1008,1027,1103,1117,1263,1275,1459	454,473,477,508,530,981,1000,1008,1027,1103,1117,1263,1275,1459
+Me	0	2	2	Uniquement LoRA		98,1467
+Attayi	0	2	2	Uniquement LoRA		981,1000
+Bazɔmu	0	2	2	Uniquement LoRA		527
+DƐRIMUPE	0	2	2	Uniquement LoRA		1330,1332
+BƐFƐMUTEWI	0	2	2	Uniquement LoRA		1141,1184
+Ubu	0	2	2	Uniquement LoRA		822,1386
+SEYƐMU	0	2	2	Uniquement LoRA		1099
+BƐWIGI	0	2	2	Uniquement LoRA		111,112
+BEDEGOLIDE	0	2	2	Uniquement LoRA		1032,1048
+BEWIZE	0	2	2	Uniquement LoRA		108,1282
+Heremakono	0	2	2	Uniquement LoRA		1331,1332
+SESIPEYI	0	2	2	Uniquement LoRA		815,1379
+SEYIBU	0	2	2	Uniquement LoRA		1312,1320
+Zebezeku	0	2	2	Uniquement LoRA		828,1392
+Kɛlɛyatɛri	0	2	2	Uniquement LoRA		321,324
+Attaye	0	2	2	Uniquement LoRA		992,1004
+Filɛn	0	2	2	Uniquement LoRA		397,399
+Franki	0	2	2	Uniquement LoRA		236,251
+BƐSI	0	2	2	Uniquement LoRA		397,590
+Fede	0	2	2	Uniquement LoRA		1055,1056
+Kpakeku	0	2	2	Uniquement LoRA		831,1395
+Kulublɛni	0	1	1	Uniquement LoRA		411
+SEYƐFU	0	1	1	Uniquement LoRA		1082
+Alipi	0	1	1	Uniquement LoRA		674
+Sɛbihi	0	1	1	Uniquement LoRA		1499
+Komiseriyasɛbɛn	0	1	1	Uniquement LoRA		426
+URIDE	0	1	1	Uniquement LoRA		577
+jihiyadi	0	1	1	Uniquement LoRA		231
+Tuwarɛgi	0	1	1	Uniquement LoRA		900
+Adɔlifu	0	1	1	Uniquement LoRA		1198
+Seyidu	2	3	1	Commun aux deux	634,1078	634,643,1078
+ATEYƐTI	0	1	1	Uniquement LoRA		904
+Bɛni	1	2	1	Commun aux deux	1124	57,1124
+ƐDEYƐMU	0	1	1	Uniquement LoRA		1089
+Arisadi	0	1	1	Uniquement LoRA		432
+Tawedɛni	0	1	1	Uniquement LoRA		62
+kabɛn	0	1	1	Uniquement LoRA		411
+Aliyu	0	1	1	Uniquement LoRA		55
+Sangha	0	1	1	Uniquement LoRA		1461
+minisirisirisirisirisirisirisariyalajɛso	0	1	1	Uniquement LoRA		515
+olɛnpiyasɛbɛn	0	1	1	Uniquement LoRA		1457
+Hɛngiriki	0	1	1	Uniquement LoRA		701
+Alzeyiriki	0	1	1	Uniquement LoRA		1499
+Gɛliyɛri	0	1	1	Uniquement LoRA		1159
+ARƐPI	0	1	1	Uniquement LoRA		644
+Monjoye	0	1	1	Uniquement LoRA		1175
+akrobati	0	1	1	Uniquement LoRA		155
+Krime	0	1	1	Uniquement LoRA		741
+Munisiɲi	0	1	1	Uniquement LoRA		693
+Safiyawu	0	1	1	Uniquement LoRA		291
+Henɛri	0	1	1	Uniquement LoRA		1207
+Lemonde	0	1	1	Uniquement LoRA		743
+Sankitwaliri	0	1	1	Uniquement LoRA		1204
+dɔnkilasɛbɛn	0	1	1	Uniquement LoRA		167
+Roze	0	1	1	Uniquement LoRA		1496
+Roberoto	0	1	1	Uniquement LoRA		680
+Niyɔriki	1	2	1	Commun aux deux	799	799,800
+Ummu	0	1	1	Uniquement LoRA		268
+Piyɛri	2	3	1	Commun aux deux	1363,1418	702,1363,1418
+Aworo	0	1	1	Uniquement LoRA		732
+Kelemɛn	0	1	1	Uniquement LoRA		727
+Ferjani	0	1	1	Uniquement LoRA		1118
+SEYƐNƐ	0	1	1	Uniquement LoRA		30
+Azinsi	0	1	1	Uniquement LoRA		727
+ƐFISE	2	3	1	Commun aux deux	588,1120	277,588,1120
+AMTORE	0	1	1	Uniquement LoRA		1096
+Annadifu	0	1	1	Uniquement LoRA		1099
+Vankuwariki	0	1	1	Uniquement LoRA		1263
+Jetsiki	0	1	1	Uniquement LoRA		735
+SEYU	0	1	1	Uniquement LoRA		706
+YƐNISE	0	1	1	Uniquement LoRA		281
+Hitileri	0	1	1	Uniquement LoRA		1198
+IYƐRISI	0	1	1	Uniquement LoRA		729
+PEDESEYƐSI	0	1	1	Uniquement LoRA		1350
+Nwokiki	0	1	1	Uniquement LoRA		1422
+Ɛrimitizi	0	1	1	Uniquement LoRA		1201
+WANE	0	1	1	Uniquement LoRA		1499
+SIYƐMU	0	1	1	Uniquement LoRA		1079
+ZEDEGE	0	1	1	Uniquement LoRA		1078
+kameleyɔn	0	1	1	Uniquement LoRA		907
+ƐNƐRIYƐSI	0	1	1	Uniquement LoRA		1079
+inzenɛri	0	1	1	Uniquement LoRA		655
+Ereyini	0	1	1	Uniquement LoRA		703
+AYE	0	1	1	Uniquement LoRA		327
+konmisɛbɛn	0	1	1	Uniquement LoRA		160
+Liberason	0	1	1	Uniquement LoRA		1401
+Kadiyan	0	1	1	Uniquement LoRA		376
+Gurunpu	0	1	1	Uniquement LoRA		1079
+Bandiyu	0	1	1	Uniquement LoRA		5
+Ulidi	4	5	1	Commun aux deux	981,983,1020,1027	981,983,1020,1027,1103
+awɛnkalo	0	1	1	Uniquement LoRA		660
+Pɛrɛtifɔri	0	1	1	Uniquement LoRA		1097
+Ɛsoru	0	1	1	Uniquement LoRA		1029
+Centralizason	0	1	1	Uniquement LoRA		1371
+Modibo	4	5	1	Commun aux deux	396,645,874,1108	396,645,874,1027,1108
+Alamawulimu	0	1	1	Uniquement LoRA		983
+Opunitan	0	1	1	Uniquement LoRA		559
+T	5	6	1	Commun aux deux	423,1140,1201,1203,1207	423,1085,1140,1201,1203,1207
+Radison	0	1	1	Uniquement LoRA		1078
+Solofisɛbɛn	0	1	1	Uniquement LoRA		1080
+Erepibilikan	0	1	1	Uniquement LoRA		632
+Aliyansi	0	1	1	Uniquement LoRA		634
+Femafɔti	0	1	1	Uniquement LoRA		1446
+tarifi	0	1	1	Uniquement LoRA		1061
+Imigadi	0	1	1	Uniquement LoRA		891
+diplomu	0	1	1	Uniquement LoRA		1157
+FRANISE	0	1	1	Uniquement LoRA		1401
+LƐZIBITEYƐSI	0	1	1	Uniquement LoRA		699
+Gomezi	0	1	1	Uniquement LoRA		729
+Confederason	0	1	1	Uniquement LoRA		1442
+Asimi	8	9	1	Commun aux deux	225,227,235,256,272,940,962,1004	225,227,235,242,256,272,940,962,1004
+Ɛɛn	0	1	1	Uniquement LoRA		680
+ALƐGƐRI	0	1	1	Uniquement LoRA		1010
+Eworo	0	1	1	Uniquement LoRA		672
+Bulkasumunbugu	0	1	1	Uniquement LoRA		414
+Arturi	0	1	1	Uniquement LoRA		1202
+Albɛri	0	1	1	Uniquement LoRA		269
+Kolizi	0	1	1	Uniquement LoRA		1078
+ZEYƐPEYƐSI	0	1	1	Uniquement LoRA		60
+AFIDE	0	1	1	Uniquement LoRA		720
+FISɛ	0	1	1	Uniquement LoRA		281
+Radesi	0	1	1	Uniquement LoRA		1112
+ɔnize	0	1	1	Uniquement LoRA		1226
+SEYƐBU	0	1	1	Uniquement LoRA		1457
+Fune	0	1	1	Uniquement LoRA		1027
+Sassi	0	1	1	Uniquement LoRA		1118
+COBE	0	1	1	Uniquement LoRA		1446
+ɲɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛfɛ	0	1	1	Uniquement LoRA		855
+tuwarege	0	1	1	Uniquement LoRA		890
+SOLOYƐSIYƐSI	0	1	1	Uniquement LoRA		1079
+LƐRIYƐRIDE	0	1	1	Uniquement LoRA		578
+suririfi	0	1	1	Uniquement LoRA		61
+Monjoyi	0	1	1	Uniquement LoRA		1180
+Uribi	0	1	1	Uniquement LoRA		469
+ɲɔgɔda	0	1	1	Uniquement LoRA		536
+Nuhu	0	1	1	Uniquement LoRA		67
+Filippi	0	1	1	Uniquement LoRA		251
+ATTI	0	1	1	Uniquement LoRA		437
+ONITEYƐMU	0	1	1	Uniquement LoRA		54
+Apekisi	0	1	1	Uniquement LoRA		869
+Drisisa	0	1	1	Uniquement LoRA		1
+YƐNISEYƐFE	0	1	1	Uniquement LoRA		281
+metɔrɔ	0	1	1	Uniquement LoRA		505
+Gine	0	1	1	Uniquement LoRA		1088
+ƐRISEYƐSI	0	1	1	Uniquement LoRA		1157
+BEDEGOLIDI	0	1	1	Uniquement LoRA		1267
+Ahamedi	0	1	1	Uniquement LoRA		1114
+M5	0	1	1	Uniquement LoRA		970
+perezidansɛbɛn	0	1	1	Uniquement LoRA		795
+SEYƐDEWO	0	1	1	Uniquement LoRA		556
+pankarti	0	1	1	Uniquement LoRA		947
+SEYƐSIYƐSI	0	1	1	Uniquement LoRA		546
+desamburuyekalo	0	1	1	Uniquement LoRA		87
+Sankayi	0	1	1	Uniquement LoRA		150
+Ɛngirisi	0	1	1	Uniquement LoRA		724
+surunbɛn	0	1	1	Uniquement LoRA		522
+gɔfɛrɛnaman-	0	1	1	Uniquement LoRA		1499
+Bɛlgi	0	1	1	Uniquement LoRA		686
+ADO	2	3	1	Commun aux deux	295,297	293,295,297
+inzinɛri	0	1	1	Uniquement LoRA		654
+Gbagbo	0	1	1	Uniquement LoRA		303
+ƐSIPE	0	1	1	Uniquement LoRA		1332
+piyɔniye	0	1	1	Uniquement LoRA		1459
+Ifoha	0	1	1	Uniquement LoRA		900
+SEPEYƐSI	0	1	1	Uniquement LoRA		313
+Bron	0	1	1	Uniquement LoRA		1118
+Ɛlisayi	0	1	1	Uniquement LoRA		240
+Irɔpu	0	1	1	Uniquement LoRA		737
+Analani	0	1	1	Uniquement LoRA		719
+MPƐMU	0	1	1	Uniquement LoRA		645
+Gahuru	0	1	1	Uniquement LoRA		578
+FISE	0	1	1	Uniquement LoRA		282
+Lorɛn	0	1	1	Uniquement LoRA		295
+Barakane	0	1	1	Uniquement LoRA		231
+Orbani	0	1	1	Uniquement LoRA		692
+Elise	0	1	1	Uniquement LoRA		1186
+ƆMUZU	0	1	1	Uniquement LoRA		281
+Sɛrgi	0	1	1	Uniquement LoRA		1099
+Jakartɛ	0	1	1	Uniquement LoRA		409
+Tayimu	0	1	1	Uniquement LoRA		799
+Mussa	0	1	1	Uniquement LoRA		634
+KAYƐSI	0	1	1	Uniquement LoRA		327
+Siyin	0	1	1	Uniquement LoRA		146
+ƐMPEYƐRI	0	1	1	Uniquement LoRA		938
+Fagibin	0	1	1	Uniquement LoRA		65
+Ikirɛni	0	1	1	Uniquement LoRA		738
+ƐRƐNƐSI	0	1	1	Uniquement LoRA		614
+IBƐKI	0	1	1	Uniquement LoRA		556
+S.A.	0	1	1	Uniquement LoRA		1045
+ƐFƐSIBEYƐSIBEYƐSI	0	1	1	Uniquement LoRA		1209
+Bubuki	0	1	1	Uniquement LoRA		548
+Sɛriki	0	1	1	Uniquement LoRA		1208
+waleɲumanlɔn	0	1	1	Uniquement LoRA		1452
+ALƐMALIDEYƐMU	0	1	1	Uniquement LoRA		395
+Ruwanda	0	1	1	Uniquement LoRA		794
+IYEFA	0	1	1	Uniquement LoRA		739
+AMPE	0	1	1	Uniquement LoRA		645
+Atayɛ	0	1	1	Uniquement LoRA		1008
+ɔna	0	1	1	Uniquement LoRA		35
+saritiyiti	0	1	1	Uniquement LoRA		874
+Tawudɛniti	0	1	1	Uniquement LoRA		878
+sogi	0	1	1	Uniquement LoRA		213
+ƐFƐSIBUKE	0	1	1	Uniquement LoRA		804
+Barahimu	0	1	1	Uniquement LoRA		1020
+perezidankan	0	1	1	Uniquement LoRA		1468
+Kalajiziki	0	1	1	Uniquement LoRA		684
+Agaribi	0	1	1	Uniquement LoRA		1112
+kɔmputɛri	0	1	1	Uniquement LoRA		1074
+Allemagne	0	1	1	Uniquement LoRA		720
+JEDEDE	0	1	1	Uniquement LoRA		230
+IYƐMU	0	1	1	Uniquement LoRA		232
+Dipolomasi	0	1	1	Uniquement LoRA		1418
+terennɛn	0	1	1	Uniquement LoRA		1111
+Onezi	0	1	1	Uniquement LoRA		332
+l'	0	1	1	Uniquement LoRA		720
+SEYƐSIBE	0	1	1	Uniquement LoRA		1320
+Etoo	0	1	1	Uniquement LoRA		410
+Jiyɛ	0	1	1	Uniquement LoRA		178
+Njamayɛ	0	1	1	Uniquement LoRA		455
+tike	0	1	1	Uniquement LoRA		321
+Siro	0	1	1	Uniquement LoRA		669
+yunivɛzi	0	1	1	Uniquement LoRA		735
+Sijarito	0	1	1	Uniquement LoRA		702
+Bubayi	0	1	1	Uniquement LoRA		302
+imaamu	0	1	1	Uniquement LoRA		413
+SEYƐRIYƐSI	0	1	1	Uniquement LoRA		109
+Zɔrizi	0	1	1	Uniquement LoRA		394
+ƐYƐRIDE	0	1	1	Uniquement LoRA		574
+AMUYERE	0	1	1	Uniquement LoRA		223
+lukɛnɛ	0	1	1	Uniquement LoRA		333
+Budapezi	0	1	1	Uniquement LoRA		692
+Dedogu	0	1	1	Uniquement LoRA		84
+orbi	0	1	1	Uniquement LoRA		469
+KARƐYƐSI	0	1	1	Uniquement LoRA		320
+Umumu	0	1	1	Uniquement LoRA		762
+Sirɔ	0	1	1	Uniquement LoRA		672
+ƐSIYƐSIPE	0	1	1	Uniquement LoRA		1330
+Aritɛri	0	1	1	Uniquement LoRA		1197
+Arinawitici	0	1	1	Uniquement LoRA		674
+AMALDƐMU	0	1	1	Uniquement LoRA		397
+PEYƐSI	0	1	1	Uniquement LoRA		158
+perezidankankankan	0	1	1	Uniquement LoRA		931
+Gilyamu	0	1	1	Uniquement LoRA		60
+J	0	1	1	Uniquement LoRA		1085
+Lyon	0	1	1	Uniquement LoRA		1209
+Anankurutɔn	0	1	1	Uniquement LoRA		879
+Kupɛritini	0	1	1	Uniquement LoRA		1418
+ƐYƐNA	0	1	1	Uniquement LoRA		1460
+EYƐSI	0	1	1	Uniquement LoRA		1083
+Fahidi	0	1	1	Uniquement LoRA		180
+ƐRIPEYE	0	1	1	Uniquement LoRA		1228
+Alhamudu	0	1	1	Uniquement LoRA		903
+Ifoga	0	1	1	Uniquement LoRA		904
+Aziki	0	1	1	Uniquement LoRA		646
+ƐNA	0	1	1	Uniquement LoRA		1483
+ZEDEGEYE	0	1	1	Uniquement LoRA		1078
+Zayimu	0	1	1	Uniquement LoRA		1363
+URƐDE	0	1	1	Uniquement LoRA		572
+Repubiliki	0	1	1	Uniquement LoRA		839
+durɔn	0	1	1	Uniquement LoRA		217
+fezibukisɛbɛn	0	1	1	Uniquement LoRA		579
+PJA	0	1	1	Uniquement LoRA		634
+ƐLIBEYITEYƐSI	0	1	1	Uniquement LoRA		691
+Ɛsitadi	3	4	1	Commun aux deux	288,321,323	321,323,331,332
+dekiriti	0	1	1	Uniquement LoRA		651
+Eneriki	0	1	1	Uniquement LoRA		1080
+REDE	0	1	1	Uniquement LoRA		1119
+Djokoviki	0	1	1	Uniquement LoRA		1422
+Nuridini	0	1	1	Uniquement LoRA		1114
+Norberi	0	1	1	Uniquement LoRA		316
+Karɛti	0	1	1	Uniquement LoRA		320
+Almawulimu	0	1	1	Uniquement LoRA		981
+ZEGBEDJI	0	1	1	Uniquement LoRA		258
+cɛmancɛlafanga-	0	1	1	Uniquement LoRA		787
+Alayini	0	1	1	Uniquement LoRA		58
+Ungirisi	0	1	1	Uniquement LoRA		692
+Biletɛri	0	1	1	Uniquement LoRA		1320
+Faladiye	0	1	1	Uniquement LoRA		1486
+diwɛn	0	1	1	Uniquement LoRA		1046
+Awitiriki	0	1	1	Uniquement LoRA		676
+Azinisi	0	1	1	Uniquement LoRA		170
+divizyon	0	1	1	Uniquement LoRA		328
+Alyoni	0	1	1	Uniquement LoRA		1467
+Chiza	0	1	1	Uniquement LoRA		681
+ƆDEYƐSI	0	1	1	Uniquement LoRA		280
+Frankifɔri	0	1	1	Uniquement LoRA		713
+Ɛmiriti	0	1	1	Uniquement LoRA		546
+PDIRI	0	1	1	Uniquement LoRA		1237
+PEYIBE	0	1	1	Uniquement LoRA		1427
+PEYƐRIGE	0	1	1	Uniquement LoRA		1038
+Nize	0	1	1	Uniquement LoRA		460
+ƐYUFA	0	1	1	Uniquement LoRA		709
+Hadizɛ	0	1	1	Uniquement LoRA		892
+ƐSIPEDE	0	1	1	Uniquement LoRA		712
+SEYƐNKI	0	1	1	Uniquement LoRA		158
+ONU	0	1	1	Uniquement LoRA		1215
+perezidanso	0	1	1	Uniquement LoRA		502
+Pekini	0	1	1	Uniquement LoRA		146
+Mukitari	0	1	1	Uniquement LoRA		232
+kalandɛri	0	1	1	Uniquement LoRA		363
+BESEYƐSI	0	1	1	Uniquement LoRA		396
+Khaziri	0	1	1	Uniquement LoRA		1118
+SEGBEDJI	0	1	1	Uniquement LoRA		646
+aliyani	0	1	1	Uniquement LoRA		257
+NƐLISON	0	1	1	Uniquement LoRA		1419
+Buwalɛmu	1	1	0	Commun aux deux	1499	1499
+Abudulayi	8	8	0	Commun aux deux	559,1021,1363,1366,1367,1370,1375	559,1021,1363,1366,1367,1370,1375
+Dawuda	2	2	0	Commun aux deux	580,585	580,585
+Menankoto	2	2	0	Commun aux deux	1243,1256	1243,1256
+Agibu	1	1	0	Commun aux deux	588	588
+Ɛri	2	2	0	Commun aux deux	292,300	292,300
+f	1	1	0	Commun aux deux	332	332
+SEYƐNITE	3	3	0	Commun aux deux	787,926,1005	787,926,1005
+Haruna	1	1	0	Commun aux deux	1	1
+helikopitɛri	1	1	0	Commun aux deux	154	154
+IYƐSI	1	1	0	Commun aux deux	327	327
+Igɔri	3	3	0	Commun aux deux	541,555,573	541,555,573
+lise	1	1	0	Commun aux deux	1459	1459
+Wiliyamu	2	2	0	Commun aux deux	1222,1223	1222,1223
+Isufu	6	6	0	Commun aux deux	297,457,459,470,472,1018	297,457,459,470,472,1018
+Hadi	1	1	0	Commun aux deux	645	645
+Loran	15	15	0	Commun aux deux	295,813,814,815,817,819,834,836,1377,1378,1379,1381,1383,1398,1400	305,813,814,815,817,819,834,836,1377,1378,1379,1381,1383,1398,1400
+Ture	8	8	0	Commun aux deux	1,223,580,585,634,1027,1049,1096	1,558,580,585,634,643,1027,1049
+B	4	4	0	Commun aux deux	321,324,864,1377	321,324,864,1377
+Kone	3	3	0	Commun aux deux	559,1027,1108	559,1027,1108
+Hamɛdi	1	1	0	Commun aux deux	299	299
+PEYƐRƐMU	1	1	0	Commun aux deux	651	651
+Iliyɛni	1	1	0	Commun aux deux	903	903
+Elodi	1	1	0	Commun aux deux	1159	1159
+Hamadi	3	3	0	Commun aux deux	634,643,1112	634,643,1112
+Zeyini	2	2	0	Commun aux deux	981,989	981,989
+Amadu	3	3	0	Commun aux deux	745,1078,1087	745,1078,1087
+Kureyisi	1	1	0	Commun aux deux	1009	1009
+Tarawore	21	21	0	Commun aux deux	183,192,277,284,394,558,578,612,644,646,648,653,658,665,804,885,1078,1222,1465	183,192,277,284,394,578,612,644,646,648,653,658,662,665,804,885,1078,1222,1465
+Seware	2	2	0	Commun aux deux	99,327	99,327
+Musutafa	1	1	0	Commun aux deux	423	423
+DEDEYƐRI	3	3	0	Commun aux deux	1022,1109,1217	1022,1109,1217
+Jinpingi	1	1	0	Commun aux deux	151	151
+Yusiri	1	1	0	Commun aux deux	1115	1115
+Iyadi	1	1	0	Commun aux deux	441	441
+Risi	1	1	0	Commun aux deux	742	742
+Akolo	1	1	0	Commun aux deux	1123	1123
+Pesina	1	1	0	Commun aux deux	683	683
+Medinandi	2	2	0	Commun aux deux	1042,1239	1042,1239
+Inza	1	1	0	Commun aux deux	192	192
+g	1	1	0	Commun aux deux	332	332
+IYƐRIPE	1	1	0	Commun aux deux	645	645
+DEZE	2	2	0	Commun aux deux	1035,1047	1035,1047
+Ikasa	4	4	0	Commun aux deux	837,840,843,849	837,840,843,849
+Habibu	7	7	0	Commun aux deux	1401,1403,1406,1408,1414,1433	1401,1403,1406,1408,1414,1433
+Sidiki	3	3	0	Commun aux deux	396,559,590	396,559,590
+D	1	1	0	Commun aux deux	258	646
+Komisɛri	3	3	0	Commun aux deux	423,1099,1216	424,1099,1216
+Azawadi	2	2	0	Commun aux deux	895,1020	895,1020
+Sumare	1	1	0	Commun aux deux	645	645
+Y	1	1	0	Commun aux deux	638	915
+Njayi	1	1	0	Commun aux deux	213	213
+Dukure	1	1	0	Commun aux deux	578	578
+Umaru	18	18	0	Commun aux deux	67,68,71,73,75,76,80,81,84,88,90,92,98,634,643,906,1021	67,68,71,73,75,76,80,81,84,90,92,98,634,643,906,1021
+Hani	1	1	0	Commun aux deux	1114	1114
+Atahɛri	4	4	0	Commun aux deux	272,282,285,902	272,282,285,902
+Rigobɛri	1	1	0	Commun aux deux	58	58
+Moti	7	7	0	Commun aux deux	67,89,572,574,1461,1463,1487	67,89,572,574,1461,1463,1487
+Samake	2	2	0	Commun aux deux	559,1027	559,1027
+Mo	1	1	0	Commun aux deux	472	472
+Wahabi	1	0	-1	Uniquement référence	1118	
+Alɛkisi	1	0	-1	Uniquement référence	1202	
+ƐRIPEZE	1	0	-1	Uniquement référence	1228	
+Wankuwɛri	1	0	-1	Uniquement référence	1263	
+Ifitari	1	0	-1	Uniquement référence	502	
+w	1	0	-1	Uniquement référence	1136	
+yɛlɛnen	1	0	-1	Uniquement référence	550	
+Dirisa	1	0	-1	Uniquement référence	1	
+OYƐMƐSI	1	0	-1	Uniquement référence	281	
+Ze	1	0	-1	Uniquement référence	777	
+Safiyatu	1	0	-1	Uniquement référence	291	
+Hitilɛri	1	0	-1	Uniquement référence	1198	
+Wɛnbileyi	1	0	-1	Uniquement référence	104	
+Nuredini	1	0	-1	Uniquement référence	1114	
+Alitɛrinative	1	0	-1	Uniquement référence	720	
+PEDEYƐRI	1	0	-1	Uniquement référence	1237	
+zezolɛnpiki	1	0	-1	Uniquement référence	1405	
+Bɛyi	1	0	-1	Uniquement référence	1467	
+ƐMUPEYƐMU	1	0	-1	Uniquement référence	645	
+Zenerasiyɔn	1	0	-1	Uniquement référence	60	
+Salɛhi	1	0	-1	Uniquement référence	1099	
+filanibintolatan	1	0	-1	Uniquement référence	1116	
+AYƐFiDe	1	0	-1	Uniquement référence	720	
+Jokowiki	1	0	-1	Uniquement référence	1422	
+SeDeWU	1	0	-1	Uniquement référence	706	
+ɲɔgɔkunbɛn	1	0	-1	Uniquement référence	1265	
+igɛrɛki	1	0	-1	Uniquement référence	915	
+Ferezani	1	0	-1	Uniquement référence	1118	
+san17	1	0	-1	Uniquement référence	762	
+Diyɛtesesi	1	0	-1	Uniquement référence	735	
+Zozɛfi	1	0	-1	Uniquement référence	1386	
+UNISƐFI	1	0	-1	Uniquement référence	1237	
+Hamane	1	0	-1	Uniquement référence	786	
+Neyi	1	0	-1	Uniquement référence	1461	
+dafiriki	1	0	-1	Uniquement référence	401	
+Ziyemiyaki	1	0	-1	Uniquement référence	708	
+SƐSIKƆMU	1	0	-1	Uniquement référence	1332	
+Barɔn	1	0	-1	Uniquement référence	1418	
+ƐRIDE	1	0	-1	Uniquement référence	1116	
+Gɛyiti	1	0	-1	Uniquement référence	690	
+Raza	1	0	-1	Uniquement référence	1124	
+Yetenen	1	0	-1	Uniquement référence	1363	
+Anaki	3	2	-1	Commun aux deux	870,873,879	870,873
+aparitɛyidi	1	0	-1	Uniquement référence	1419	
+Yaan’	1	0	-1	Uniquement référence	1486	
+Annadifi	1	0	-1	Uniquement référence	1099	
+Uruwati	1	0	-1	Uniquement référence	778	
+Kanfe	1	0	-1	Uniquement référence	1197	
+Tinizi	2	1	-1	Commun aux deux	1111,1118	1111
+perezidandankan	1	0	-1	Uniquement référence	1467	
+Tayimi	1	0	-1	Uniquement référence	799	
+danolo	1	0	-1	Uniquement référence	918	
+nɛgɛpanpanran	1	0	-1	Uniquement référence	428	
+Aradɛsi	1	0	-1	Uniquement référence	1112	
+wideyo	1	0	-1	Uniquement référence	505	
+Uruwanda	1	0	-1	Uniquement référence	794	
+kakililatigɛ	1	0	-1	Uniquement référence	643	
+Alifadi	1	0	-1	Uniquement référence	813	
+Bidapɛsiti	1	0	-1	Uniquement référence	692	
+Erɔ	1	0	-1	Uniquement référence	732	
+zolɛnpiki	1	0	-1	Uniquement référence	777	
+ƐSIYAYƐRI	1	0	-1	Uniquement référence	1087	
+Agerebi	1	0	-1	Uniquement référence	1112	
+Baviyɛri	1	0	-1	Uniquement référence	706	
+Adɔlifi	1	0	-1	Uniquement référence	1198	
+Alɛkese	1	0	-1	Uniquement référence	1139	
+EDEYƐMU	1	0	-1	Uniquement référence	1089	
+Lebedeme	1	0	-1	Uniquement référence	975	
+SeyIwO	1	0	-1	Uniquement référence	777	
+Fagibini	1	0	-1	Uniquement référence	65	
+Kirime	1	0	-1	Uniquement référence	741	
+bɛɛdunfanga	1	0	-1	Uniquement référence	1349	
+APEZEYƐSI	1	0	-1	Uniquement référence	280	
+kulun	2	1	-1	Commun aux deux	423,424	684
+Ke	1	0	-1	Uniquement référence	1439	
+PEDESƐKI	1	0	-1	Uniquement référence	1350	
+Kopobarayi	1	0	-1	Uniquement référence	1390	
+Fesibuku	1	0	-1	Uniquement référence	579	
+Elihaji	1	0	-1	Uniquement référence	892	
+togodalayɛrɛmɛrakafo	1	0	-1	Uniquement référence	71	
+IYℇNITℇMu	1	0	-1	Uniquement référence	54	
+Antuwani	1	0	-1	Uniquement référence	728	
+ƐMUSƐNKI	1	0	-1	Uniquement référence	916	
+ASE	3	2	-1	Commun aux deux	321,327,409	332
+bɛɛɛ	1	0	-1	Uniquement référence	456	
+ɲɔgɔsɔsɔ	1	0	-1	Uniquement référence	366	
+Doromi	1	0	-1	Uniquement référence	1204	
+bɔlɔlɔkanɲɔgɔye	1	0	-1	Uniquement référence	1099	
+Yusɛfi	1	0	-1	Uniquement référence	1118	
+Zɔrɔzi	1	0	-1	Uniquement référence	394	
+Akisiyɔn	1	0	-1	Uniquement référence	1209	
+npamuru	1	0	-1	Uniquement référence	1200	
+Femafuti	1	0	-1	Uniquement référence	1466	
+Modiibo	1	0	-1	Uniquement référence	1027	
+Nɔri	1	0	-1	Uniquement référence	1088	
+Nɛlisɔni	1	0	-1	Uniquement référence	1419	
+kan’	1	0	-1	Uniquement référence	366	
+Kizi	1	0	-1	Uniquement référence	151	
+Dandazi	1	0	-1	Uniquement référence	472	
+rigibi	1	0	-1	Uniquement référence	1419	
+Zapɔn	1	0	-1	Uniquement référence	777	
+Nɔribɛri	1	0	-1	Uniquement référence	316	
+Riseliye	1	0	-1	Uniquement référence	1208	
+Bɛnisuku	1	0	-1	Uniquement référence	57	
+poliitiki	1	0	-1	Uniquement référence	731	
+perezidanti	1	0	-1	Uniquement référence	644	
+kaasa	1	0	-1	Uniquement référence	491	
+Ahamari	1	0	-1	Uniquement référence	772	
+Konsɛyi	1	0	-1	Uniquement référence	918	
+ɛfiyɛri	1	0	-1	Uniquement référence	61	
+seginen	1	0	-1	Uniquement référence	152	
+Ansari	1	0	-1	Uniquement référence	61	
+Afusiyatu	1	0	-1	Uniquement référence	57	
+Kadijatu	1	0	-1	Uniquement référence	644	
+solidɛri	1	0	-1	Uniquement référence	60	
+Hanri	1	0	-1	Uniquement référence	1207	
+Liberasiyɔn	1	0	-1	Uniquement référence	1401	
+deveni	1	0	-1	Uniquement référence	1439	
+Muhamudi	1	0	-1	Uniquement référence	1027	
+powɛri	1	0	-1	Uniquement référence	737	
+suganli	1	0	-1	Uniquement référence	262	
+AYƐRIDE	1	0	-1	Uniquement référence	635	
+FAKI	1	0	-1	Uniquement référence	634	
+Zebizeku	1	0	-1	Uniquement référence	1392	
+Ramadani	2	1	-1	Commun aux deux	981,983	502
+ɲininikɛsɛbɛn	1	0	-1	Uniquement référence	1246	
+Lɔnduru	1	0	-1	Uniquement référence	102	
+Kiyasunbuwa	1	0	-1	Uniquement référence	1122	
+Alimawulidi	1	0	-1	Uniquement référence	983	
+DEYƐREYƐFU	1	0	-1	Uniquement référence	648	
+duwane	1	0	-1	Uniquement référence	1460	
+sɛputanburukalo	1	0	-1	Uniquement référence	719	
+Kalazidiziki	1	0	-1	Uniquement référence	684	
+Lesɔri	1	0	-1	Uniquement référence	1029	
+Petɛri	1	0	-1	Uniquement référence	702	
+Nbayi	1	0	-1	Uniquement référence	204	
+Naziyonale	1	0	-1	Uniquement référence	101	
+Kapu	1	0	-1	Uniquement référence	409	
+SEYƐNIPE	1	0	-1	Uniquement référence	918	
+kumaleselisɛbɛn	1	0	-1	Uniquement référence	217	
+ZIDEDE	1	0	-1	Uniquement référence	230	
+spɔri	1	0	-1	Uniquement référence	1457	
+Bayeribɔki	1	0	-1	Uniquement référence	719	
+Aliyuni	1	0	-1	Uniquement référence	1467	
+Farankifɔri	1	0	-1	Uniquement référence	713	
+WƐNTIKATI	1	0	-1	Uniquement référence	1401	
+dɔwɔrɛ	1	0	-1	Uniquement référence	1050	
+bekebele	1	0	-1	Uniquement référence	147	
+Jori	1	0	-1	Uniquement référence	502	
+minisiriɲɛgɔ	1	0	-1	Uniquement référence	232	
+Gomɛzi	1	0	-1	Uniquement référence	729	
+taamasiyɛnen	1	0	-1	Uniquement référence	973	
+Jamayiki	1	0	-1	Uniquement référence	1422	
+ODEDE	1	0	-1	Uniquement référence	280	
+Fahadi	1	0	-1	Uniquement référence	180	
+Annalena	1	0	-1	Uniquement référence	719	
+Kolɛkisiyɔn	1	0	-1	Uniquement référence	1078	
+Gaharu	1	0	-1	Uniquement référence	578	
+Uludi	1	0	-1	Uniquement référence	1103	
+sosiyalisiti	1	0	-1	Uniquement référence	298	
+politki	1	0	-1	Uniquement référence	722	
+ƐMIPEYƐRI	1	0	-1	Uniquement référence	938	
+daraki	1	0	-1	Uniquement référence	1124	
+witiyɛmu	1	0	-1	Uniquement référence	102	
+Bulɔndɛn	1	0	-1	Uniquement référence	1467	
+perezidann	1	0	-1	Uniquement référence	1495	
+Wikitɔri	1	0	-1	Uniquement référence	692	
+Ɛrɛnbo	1	0	-1	Uniquement référence	690	
+sanseleri	1	0	-1	Uniquement référence	719	
+Kopobɛrɛ	1	0	-1	Uniquement référence	826	
+Ahamadi	1	0	-1	Uniquement référence	1114	
+Agi	11	10	-1	Commun aux deux	272,282,285,902,903,981,989,1008,1106	272,285,902,903,981,989,1000,1008
+SENOSIME	1	0	-1	Uniquement référence	1413	
+Gɛfɛrɛnɛri	1	0	-1	Uniquement référence	558	
+Mutusami	1	0	-1	Uniquement référence	1124	
+CEYƐRIYƐSI	1	0	-1	Uniquement référence	109	
+orize	1	0	-1	Uniquement référence	677	
+SIKI	2	1	-1	Commun aux deux	1330,1332	1332
+megewati	1	0	-1	Uniquement référence	1085	
+Hongiri	1	0	-1	Uniquement référence	687	
+Pariziyɛn	1	0	-1	Uniquement référence	1199	
+Lediriyan	1	0	-1	Uniquement référence	1099	
+Ɛsizizarito	1	0	-1	Uniquement référence	702	
+Ɔriban	1	0	-1	Uniquement référence	692	
+Sangayi	1	0	-1	Uniquement référence	150	
+Kahaziri	1	0	-1	Uniquement référence	1118	
+Liyɔn	1	0	-1	Uniquement référence	1209	
+Geliye	1	0	-1	Uniquement référence	1159	
+Bariselɔni	1	0	-1	Uniquement référence	588	
+faransɛzi	1	0	-1	Uniquement référence	1209	
+hakilatigɛ	1	0	-1	Uniquement référence	781	
+Alibɛri	1	0	-1	Uniquement référence	269	
+politlilatigɛ	1	0	-1	Uniquement référence	34	
+ERƐSA	1	0	-1	Uniquement référence	1157	
+helikɔpitɛri	1	0	-1	Uniquement référence	147	
+Nowaki	1	0	-1	Uniquement référence	1422	
+Sebihi	1	0	-1	Uniquement référence	1499	
+Afirikɛni	1	0	-1	Uniquement référence	794	
+Porodɛki	1	0	-1	Uniquement référence	260	
+Abedelifatani	1	0	-1	Uniquement référence	1114	
+ntolatann	1	0	-1	Uniquement référence	1494	
+peyazi	1	0	-1	Uniquement référence	1064	
+BEWEZE	1	0	-1	Uniquement référence	1282	
+INISWƐFU	1	0	-1	Uniquement référence	281	
+Perɛn	1	0	-1	Uniquement référence	1139	
+Sangare	9	8	-1	Commun aux deux	396,590,626,634,643,1078,1093	396,590,626,634,643,1078,1093
+ƐFIYƐSIDE	1	0	-1	Uniquement référence	546	
+Porotɛkisiyɔn	1	0	-1	Uniquement référence	772	
+Bone	1	0	-1	Uniquement référence	727	
+Bɛliziki	1	0	-1	Uniquement référence	686	
+Hakilalasɛbɛn	1	0	-1	Uniquement référence	537	
+zuwɛkalo	1	0	-1	Uniquement référence	1320	
+Repibiliki	1	0	-1	Uniquement référence	538	
+Afirini	1	0	-1	Uniquement référence	788	
+Erɔpu	10	9	-1	Commun aux deux	693,701,721,724,727,737,1099,1204,1211,1215	143,693,701,721,724,727,1204,1211,1215
+Robɛrito	1	0	-1	Uniquement référence	680	
+Tuwufiki	1	0	-1	Uniquement référence	1114	
+Ɲɛmɛgɔyaso	1	0	-1	Uniquement référence	1340	
+baarakɛsariyɛ	1	0	-1	Uniquement référence	136	
+bɛɛjɛsiniɲɛsigi	1	0	-1	Uniquement référence	66	
+Wenbileyi	1	0	-1	Uniquement référence	679	
+Ikɛrɛni	1	0	-1	Uniquement référence	738	
+Sisitɛmu	2	1	-1	Commun aux deux	1079,1080	1080
+Alimawuludi	1	0	-1	Uniquement référence	981	
+perezidanmasaso	1	0	-1	Uniquement référence	502	
+Yutubu	1	0	-1	Uniquement référence	1207	
+Oroze	1	0	-1	Uniquement référence	1496	
+KIV	1	0	-1	Uniquement référence	1082	
+ɲɛjɔrɔyɔ	1	0	-1	Uniquement référence	840	
+kunnafonolajɛ	1	0	-1	Uniquement référence	1006	
+Rin	1	0	-1	Uniquement référence	703	
+Sɛrigi	1	0	-1	Uniquement référence	1099	
+ɛrɛfi	1	0	-1	Uniquement référence	61	
+Perin	1	0	-1	Uniquement référence	1202	
+AYƐMUPE	1	0	-1	Uniquement référence	645	
+Jire	1	0	-1	Uniquement référence	178	
+Opitɛ	1	0	-1	Uniquement référence	559	
+Alɛn	1	0	-1	Uniquement référence	58	
+telimen	1	0	-1	Uniquement référence	1135	
+PEYƐRIZE	1	0	-1	Uniquement référence	1038	
+Bayi	1	0	-1	Uniquement référence	981	
+tɛn’	1	0	-1	Uniquement référence	152	
+Emɛrizansi	1	0	-1	Uniquement référence	634	
+Tɛsikere	2	0	-2	Uniquement référence	475,481	
+Simon	2	0	-2	Uniquement référence	58,90	
+Faranki	2	0	-2	Uniquement référence	236,251	
+Giyomu	2	0	-2	Uniquement référence	55,60	
+Kapakepeku	2	0	-2	Uniquement référence	831,1395	
+Erepibiliki	2	0	-2	Uniquement référence	573,1483	
+zile	2	0	-2	Uniquement référence	1147,1150	
+ƐMU	2	0	-2	Uniquement référence	223,430	
+guduron	2	0	-2	Uniquement référence	427,428	
+Mɔntezuwa	2	0	-2	Uniquement référence	1175,1180	
+Solisiyɔn	2	0	-2	Uniquement référence	1079,1080	
+ƐLiZeBeTe	2	0	-2	Uniquement référence	691,699	
+ATETE	2	0	-2	Uniquement référence	437,904	
+Ɔnzi	2	0	-2	Uniquement référence	321,324	
+Biriziti	2	0	-2	Uniquement référence	828,1392	
+DeYℇNI	2	0	-2	Uniquement référence	44,46	
+Kereyatɛri	2	0	-2	Uniquement référence	321,324	
+Birino	2	0	-2	Uniquement référence	258,646	
+DEZESESE	2	0	-2	Uniquement référence	217,220	
+K	6	4	-2	Commun aux deux	122,205,332,455,1128,1129	205,332,1128,1129
+Bubeyi	6	4	-2	Commun aux deux	293,296,302,308,311,314	293,296,311,314
+Wudi	2	0	-2	Uniquement référence	308,310	
+ɛsipɔritifu	2	0	-2	Uniquement référence	772,1460	
+ɲininikɛcakɛda	2	0	-2	Uniquement référence	729,1492	
+SEDEYAWO	2	0	-2	Uniquement référence	556,852	
+AyɛFiPe	2	0	-2	Uniquement référence	822,837	
+Azansi	2	0	-2	Uniquement référence	170,727	
+DEYƐSIPE	2	0	-2	Uniquement référence	1330,1332	
+Fɛyisibuku	2	0	-2	Uniquement référence	804,1209	
+kelewu	2	0	-2	Uniquement référence	669,672	
+Enɛrizi	2	0	-2	Uniquement référence	1079,1080	
+ENA	2	0	-2	Uniquement référence	1460,1483	
+Ciro	2	0	-2	Uniquement référence	669,672	
+Dakaru	2	0	-2	Uniquement référence	795,1406	
+AMALIDƐMU	2	0	-2	Uniquement référence	395,397	
+DEYƐRƐMUPE	2	0	-2	Uniquement référence	1330,1332	
+PEDEZE	2	0	-2	Uniquement référence	1078,1087	
+Beyatirisi	2	0	-2	Uniquement référence	831,1395	
+Umu	2	0	-2	Uniquement référence	268,762	
+BEYƐFEYƐMUTEVE	2	0	-2	Uniquement référence	1141,1184	
+Ɛmi	3	1	-2	Commun aux deux	438,545,546	90
+SEGEBEJI	2	0	-2	Uniquement référence	258,646	
+Aritiri	2	0	-2	Uniquement référence	1197,1202	
+Kayi	10	8	-2	Commun aux deux	193,196,199,423,424,426,432,877	199,423,424,426,432,877
+taransiziyɔn	2	0	-2	Uniquement référence	787,926	
+Afirirki	2	0	-2	Uniquement référence	199,1432	
+Elize	2	0	-2	Uniquement référence	240,1186	
+Geyi	2	0	-2	Uniquement référence	299,312	
+Titayi	2	0	-2	Uniquement référence	826,1390	
+AYƐSI	3	1	-2	Commun aux deux	321,325,327	409
+Ibarahimu	2	0	-2	Uniquement référence	472,1114	
+Arinotowiki	2	0	-2	Uniquement référence	674,676	
+SƐNKI	3	0	-3	Uniquement référence	438,545,546	
+s	5	2	-3	Commun aux deux	287,332,1045,1197,1202	332,1202
+ƐSIYAYERI	3	0	-3	Uniquement référence	1078,1079,1080	
+Nuhumu	8	5	-3	Commun aux deux	67,72,73,74,78,79,80,84	72,73,74,78,80
+perezidansigi	3	0	-3	Uniquement référence	557,573,1398	
+Mosa	3	0	-3	Uniquement référence	272,282,902	
+Ndawo	3	0	-3	Uniquement référence	232,244,931	
+tiwiti	3	0	-3	Uniquement référence	235,238,712	
+BEVEZE	3	0	-3	Uniquement référence	108,111,112	
+Koyite	3	0	-3	Uniquement référence	1068,1070,1074	
+ɛnzeniyɛri	3	0	-3	Uniquement référence	654,655,663	
+Iniyɔn	3	0	-3	Uniquement référence	538,573,1460	
+Ɲameyi	3	0	-3	Uniquement référence	455,499,502	
+APEZIYƐSI	3	0	-3	Uniquement référence	269,289	
+Wiye	3	0	-3	Uniquement référence	781,782,801	
+Mukutari	3	0	-3	Uniquement référence	232,931,1250	
+Pilatifɔrumu	3	0	-3	Uniquement référence	1097,1106,1499	
+IYƐRIDE	13	10	-3	Commun aux deux	542,546,551,557,571,572,573,574,577,578,580,581,585	538,542,546,551,557,571,573,580,581,585
+Hibɛri	3	0	-3	Uniquement référence	632,633,641	
+nimoro	3	0	-3	Uniquement référence	563,567,1073	
+ASEYI	3	0	-3	Uniquement référence	646,648,649	
+PeYℇMu	4	0	-4	Uniquement référence	11,24,42,54	
+Miniki	4	0	-4	Uniquement référence	687,689,713,728	
+Nizɛri	13	9	-4	Commun aux deux	454,455,460,469,480,493,521,523,526,536,1018,1019,1029	191,454,469,480,493,526,536,1019,1029
+Jene	8	4	-4	Commun aux deux	71,76,84,539,572,574,575,577	71,84,539,572
+EDEYƐSI	4	0	-4	Uniquement référence	1079,1080,1083,1094	
+Gurupu	4	0	-4	Uniquement référence	1078,1079,1080,1087	
+Alizeri	4	0	-4	Uniquement référence	1020,1097,1116,1499	
+BEYƐSIYƐSI	4	0	-4	Uniquement référence	396,397,590,595	
+perezidanfanga	4	0	-4	Uniquement référence	518,521,571,632	
+Atayi	5	0	-5	Uniquement référence	981,992,1000,1004,1008	
+Alimaɲi	5	0	-5	Uniquement référence	687,688,720,721,724	
+Otirisi	5	0	-5	Uniquement référence	102,672,675,676,681	
+SEYIBE	5	0	-5	Uniquement référence	1282,1312,1320,1330,1332	
+Eto	5	0	-5	Uniquement référence	395,397,399,410,609	
+AYƐRIPE	5	0	-5	Uniquement référence	632,634,642,644,645	
+ƐMISƐNKI	6	1	-5	Commun aux deux	918,935,941,945,946,970	941
+Damiyɛn	7	2	-5	Commun aux deux	1131,1140,1148,1169,1201,1203,1207	1203,1207
+federasiyɔn	6	0	-6	Uniquement référence	774,1472,1474,1476,1477,1493	
+FISI	6	0	-6	Uniquement référence	277,280,281,282,399,609	
+Uruwayiti	6	0	-6	Uniquement référence	744,745,746,748,760,764	
+ɔlɔ	6	0	-6	Uniquement référence	108,146,321,411,506,1282	
+Femafutu	6	0	-6	Uniquement référence	1442,1445,1446,1467,1495	
+Abijan	7	0	-7	Uniquement référence	294,315,832,833,1396,1397,1398	
+SEPEYI	9	2	-7	Commun aux deux	313,814,815,817,834,1378,1379,1381,1398	814,1378
+Hɔngiri	7	0	-7	Uniquement référence	687,688,692,701,722,723,751	
+Bazumu	10	3	-7	Commun aux deux	454,477,486,500,508,509,527,530,534	477,509,530
+ƐRƐFIPE	8	0	-8	Uniquement référence	438,545,916,918,935,945,946,970	
+IYƐFA	8	0	-8	Uniquement référence	687,693,703,707,709,729,735,739	
+B2Golodi	9	0	-9	Uniquement référence	1029,1032,1033,1036,1039,1044,1045,1046,1048	
+w’	9	0	-9	Uniquement référence	74,255,368,656,770,851,944,946,1410	
+m’	11	0	-11	Uniquement référence	28,364,422,453,628,667,763,777,809,1281,1413	
+bɛn’	11	0	-11	Uniquement référence	12,48,283,286,824,962,1042,1111,1116,1388	
+ɔnsi	13	0	-13	Uniquement référence	1029,1036,1037,1038,1226,1227,1228	
+Litile	14	0	-14	Uniquement référence	1032,1034,1043,1044,1047,1222,1223,1224,1230,1243,1249,1257,1263,1272	
+Nk’	15	0	-15	Uniquement référence	216,369,403,678,680,682,749,849,920,1121,1132,1254,1409,1441,1471	
+yann’	20	0	-20	Uniquement référence	48,65,179,222,231,254,316,400,429,598,689,966,996,1037,1090,1094,1151,1223,1293,1319	
+AN’	48	0	-48	Uniquement référence	139,264,266,286,334,345,378,413,456,489,500,501,518,525,535,643,663,723,748,752,814,849,894,942,1017,1030,1086,1088,1099,1186,1194,1203,1215,1224,1228,1262,1309,1311,1343,1350,1352,1376,1391,1413,1428,1466,1490	

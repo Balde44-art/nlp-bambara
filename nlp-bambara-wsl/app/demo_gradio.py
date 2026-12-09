@@ -4,7 +4,7 @@ Prerequis : avoir fait le notebook 05 (dossier models/nllb-fr-bam-lora, ou ADAPT
 
     bash lancer_interface.sh        (ou : python app/demo_gradio.py)
 
-Puis ouvrir http://127.0.0.1:7860 dans le navigateur.
+Puis ouvrir http://127.0.0.1:7860 dans le navigateur Windows (WSL n'ouvre pas de navigateur tout seul).
 Sur une carte de moins de 6 Go, un seul modele est charge (mode economique).
 """
 
@@ -492,7 +492,7 @@ with gr.Blocks(**blocks_kwargs) as demo:
     clear_btn.click(lambda: ("", "", ""), None, [text_in, text_out, info])
 
 if __name__ == "__main__":
-    print("Modèles chargés. Ouvre http://127.0.0.1:7860 dans le navigateur.")
+    print("Modèles chargés. Ouvre http://127.0.0.1:7860 dans le navigateur Windows.")
     LAUNCH = dict(server_name="127.0.0.1", server_port=7860, inbrowser=False)
     if GR_MAJOR >= 6:                  # Gradio 6 : le style se donne à launch()
         try:

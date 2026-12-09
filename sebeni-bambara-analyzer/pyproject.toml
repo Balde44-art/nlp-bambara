@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bambara-morph-analyzer"
+version = "0.1.0"
+description = "Separate CLI bridge to a configured Sebeni Bambara analyzer"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+bambara-analyze = "bambara_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

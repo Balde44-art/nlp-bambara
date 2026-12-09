@@ -1,0 +1,15 @@
+indicateur	bam	lora
+Nombre de mots	34463	32148
+Analyses étapes 0 à 5	32679	30280
+Étape 0	28707	27042
+Morphologie étapes 1 à 5	3972	3238
+Nonbamana étape 6	31	122
+Nombres traités par le tokenizer	595	626
+Sans analyse	1158	1120
+Mots ambigus	23955	23024
+Couverture étapes 0-5 (%) - bam	94.82	
+Couverture étapes 0-5 (%) - lora	94.19	
+Mots inconnus distincts - bam	434	
+Mots inconnus distincts - lora	451	
+Formes nonbamana distinctes - bam	24	
+Formes nonbamana distinctes - lora	94	

@@ -1,0 +1,24 @@
+# Environnement Python local
+.venv/
+venv/
+env/
+
+# Fichiers Python générés
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Outils de développement
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Fichiers locaux de configuration et secrets
+.env
+.env.*
+!.env.example
+
+# Artefacts locaux d'expérimentation
+runs/
+models/

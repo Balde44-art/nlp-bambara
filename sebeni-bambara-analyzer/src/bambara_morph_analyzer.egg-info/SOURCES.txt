@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+src/bambara_analyzer/__init__.py
+src/bambara_analyzer/cli.py
+src/bambara_morph_analyzer.egg-info/PKG-INFO
+src/bambara_morph_analyzer.egg-info/SOURCES.txt
+src/bambara_morph_analyzer.egg-info/dependency_links.txt
+src/bambara_morph_analyzer.egg-info/entry_points.txt
+src/bambara_morph_analyzer.egg-info/top_level.txt
